@@ -47,6 +47,8 @@ agente-ia/
 
 ---
 
+[Ver pipeline completo con resultados reales](https://colab.research.google.com/drive/1iPnlNphRxmm9faaNJABm31CZbH6DBd21?usp=sharing)
+
 ## Autor
 
 Bryan Perez Aquino — Estudiante de Data Science & IA, ISIL
